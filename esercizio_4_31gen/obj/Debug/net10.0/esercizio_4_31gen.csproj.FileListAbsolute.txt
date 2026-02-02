@@ -1,0 +1,14 @@
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/bin/Debug/net10.0/esercizio_4_31gen
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/bin/Debug/net10.0/esercizio_4_31gen.deps.json
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/bin/Debug/net10.0/esercizio_4_31gen.runtimeconfig.json
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/bin/Debug/net10.0/esercizio_4_31gen.dll
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/bin/Debug/net10.0/esercizio_4_31gen.pdb
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/obj/Debug/net10.0/esercizio_4_31gen.GeneratedMSBuildEditorConfig.editorconfig
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/obj/Debug/net10.0/esercizio_4_31gen.AssemblyInfoInputs.cache
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/obj/Debug/net10.0/esercizio_4_31gen.AssemblyInfo.cs
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/obj/Debug/net10.0/esercizio_4_31gen.csproj.CoreCompileInputs.cache
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/obj/Debug/net10.0/esercizio_4_31gen.dll
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/obj/Debug/net10.0/refint/esercizio_4_31gen.dll
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/obj/Debug/net10.0/esercizio_4_31gen.pdb
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/obj/Debug/net10.0/esercizio_4_31gen.genruntimeconfig.cache
+/Users/lorenzoandreella/Desktop/csharp_31gen/esercizio_4_31gen/obj/Debug/net10.0/ref/esercizio_4_31gen.dll
